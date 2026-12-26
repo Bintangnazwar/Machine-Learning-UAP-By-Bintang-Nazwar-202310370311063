@@ -1,0 +1,191 @@
+/* ==========================================================================
+   MINING DATA INTELLIGENCE SYSTEM (MDIS)
+   Modern Industrial Mining Enterprise Dashboard Theme
+   ========================================================================== */
+
+:root {
+    --mdis-navy: #10243A;
+    --mdis-navy-light: #18365B;
+    --mdis-slate: #1E293B;
+    --mdis-steel: #334155;
+    --mdis-gray: #64748B;
+    --mdis-border: #CBD5E1;
+    --mdis-bg: #F3F6FA;
+    --mdis-card: #FFFFFF;
+    --mdis-orange: #F28C28;
+    --mdis-orange-dark: #D97706;
+    --mdis-green: #16A36A;
+    --mdis-yellow: #D97706;
+    --mdis-red: #DC3545;
+}
+
+/* Global App Background & Typography */
+.stApp {
+    background-color: var(--mdis-bg);
+    color: var(--mdis-slate);
+    font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, var(--mdis-navy) 0%, var(--mdis-navy-light) 100%);
+    border-right: 3px solid var(--mdis-orange);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #F8FAFC !important;
+}
+
+section[data-testid="stSidebar"] .stSelectbox label,
+section[data-testid="stSidebar"] .stMultiSelect label,
+section[data-testid="stSidebar"] .stDateInput label {
+    color: #CBD5E1 !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+/* Enterprise Header Banner */
+.mdis-header-banner {
+    background: linear-gradient(135deg, var(--mdis-navy) 0%, var(--mdis-navy-light) 70%, #1E3A5F 100%);
+    color: #FFFFFF;
+    padding: 1.5rem 2rem;
+    border-radius: 12px;
+    border-left: 6px solid var(--mdis-orange);
+    box-shadow: 0 4px 16px rgba(11, 25, 44, 0.15);
+    margin-bottom: 1.5rem;
+}
+
+.mdis-header-banner h1 {
+    color: #FFFFFF !important;
+    font-size: 1.65rem;
+    font-weight: 800;
+    margin: 0 0 0.35rem 0;
+    letter-spacing: 0.3px;
+}
+
+.mdis-header-banner p {
+    color: #CBD5E1 !important;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* KPI Cards */
+.mdis-kpi-card {
+    background-color: var(--mdis-card);
+    border-radius: 10px;
+    padding: 1.15rem 1.25rem;
+    border: 1px solid #E2E8F0;
+    border-top: 4px solid var(--mdis-navy);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    height: 100%;
+}
+
+.mdis-kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.1);
+}
+
+.mdis-kpi-card.accent-orange { border-top-color: var(--mdis-orange); }
+.mdis-kpi-card.accent-green  { border-top-color: var(--mdis-green); }
+.mdis-kpi-card.accent-yellow { border-top-color: var(--mdis-yellow); }
+.mdis-kpi-card.accent-red    { border-top-color: var(--mdis-red); }
+
+.mdis-kpi-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--mdis-gray);
+    margin-bottom: 0.4rem;
+}
+
+.mdis-kpi-value {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: var(--mdis-navy);
+    line-height: 1.2;
+    margin-bottom: 0.35rem;
+}
+
+.mdis-kpi-sub {
+    font-size: 0.8rem;
+    color: var(--mdis-steel);
+}
+
+/* Status Badges */
+.mdis-badge {
+    display: inline-block;
+    padding: 0.22rem 0.65rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.mdis-badge-good {
+    background-color: #DCFCE7;
+    color: #166534;
+    border: 1px solid #86EFAC;
+}
+
+.mdis-badge-warn {
+    background-color: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #FCD34D;
+}
+
+.mdis-badge-crit {
+    background-color: #FEE2E2;
+    color: #991B1B;
+    border: 1px solid #FCA5A5;
+}
+
+.mdis-badge-info {
+    background-color: #E0F2FE;
+    color: #075985;
+    border: 1px solid #7DD3FC;
+}
+
+/* Section Panel */
+.mdis-panel {
+    background-color: var(--mdis-card);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 1px 6px rgba(15, 23, 42, 0.05);
+    margin-bottom: 1rem;
+}
+
+.mdis-section-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--mdis-navy);
+    border-left: 4px solid var(--mdis-orange);
+    padding-left: 0.75rem;
+    margin: 1.25rem 0 0.75rem 0;
+}
+
+/* Buttons */
+.stButton > button[kind="primary"] {
+    background-color: var(--mdis-orange) !important;
+    border-color: var(--mdis-orange) !important;
+    color: #FFFFFF !important;
+    font-weight: 700;
+    border-radius: 8px;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: var(--mdis-orange-dark) !important;
+    border-color: var(--mdis-orange-dark) !important;
+}
+
+/* Footer */
+.mdis-footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--mdis-gray);
+    padding: 1.25rem 0 0.5rem 0;
+    border-top: 1px solid #E2E8F0;
+    margin-top: 2rem;
+}

@@ -1,0 +1,5 @@
+model_name,model_file,accuracy,precision,recall,f1_score,roc_auc,class_labels_json,confusion_matrix_json,train_samples,test_samples,training_time_sec,is_best
+Random Forest Hazard,random_forest_hazard.pkl,0.27,0.2712,0.27,0.2702,0.4915,"[""Ekstrem"", ""Rendah"", ""Sedang"", ""Tinggi""]","[[40, 30, 35, 40], [30, 28, 30, 32], [43, 35, 41, 46], [45, 33, 39, 53]]",2400,600,0.524,True
+XGBoost Hazard,xgboost_hazard.pkl,0.2517,0.2465,0.2517,0.2332,0.5081,"[""Ekstrem"", ""Rendah"", ""Sedang"", ""Tinggi""]","[[26, 5, 48, 66], [20, 7, 42, 51], [24, 11, 51, 79], [37, 8, 58, 67]]",2400,600,1.309,False
+Gradient Boosting Hazard,gradient_boosting_hazard.pkl,0.2583,0.2323,0.2583,0.2304,0.4932,"[""Ekstrem"", ""Rendah"", ""Sedang"", ""Tinggi""]","[[26, 4, 49, 66], [19, 2, 37, 62], [24, 7, 56, 78], [33, 5, 61, 71]]",2400,600,1.38,False
+Decision Tree Hazard,decision_tree_hazard.pkl,0.23,0.2349,0.23,0.2302,0.495,"[""Ekstrem"", ""Rendah"", ""Sedang"", ""Tinggi""]","[[42, 39, 30, 34], [43, 19, 30, 28], [55, 31, 33, 46], [50, 39, 37, 44]]",2400,600,0.011,False

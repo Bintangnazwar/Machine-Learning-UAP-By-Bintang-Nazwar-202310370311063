@@ -1,0 +1,6 @@
+model_name,model_file,mae,rmse,r2_score,mape_pct,cv_rmse,train_samples,test_samples,training_time_sec,is_best
+Linear Regression,linear_regression.pkl,710.3394,895.7151,-0.0033,18.4984,906.7856,6400,1600,0.061,True
+XGBoost Regressor,xgboost_regressor.pkl,712.305,896.3773,-0.0048,18.5385,910.0812,6400,1600,4.796,False
+Gradient Boosting Regressor,gradient_boosting_regressor.pkl,712.1761,897.4267,-0.0072,18.5384,910.1292,6400,1600,6.035,False
+Random Forest Regressor,random_forest_regressor.pkl,713.312,897.6347,-0.0076,18.5503,909.363,6400,1600,3.013,False
+Decision Tree Regressor,decision_tree_regressor.pkl,721.1737,908.6581,-0.0325,18.7258,920.2898,6400,1600,0.13,False

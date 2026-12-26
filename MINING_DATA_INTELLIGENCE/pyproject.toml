@@ -1,0 +1,19 @@
+[project]
+name = "mining-data-intelligence"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "bintangnazwar", email = "bintangnm403@gmail.com"},
+]
+dependencies = ["streamlit>=1.69.0", "pandas>=3.1.2", "numpy>=2.5.5", "openpyxl>=3.1.5", "scikit-learn>=1.10.0", "xgboost>=3.5.0", "plotly>=7.3.0", "joblib>=1.6.0", "pillow>=13.0.0", "scipy>=1.18.1"]
+requires-python = ">=3.12"
+readme = "README.md"
+license = "MIT"
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+
+[tool.pdm]
+distribution = true

@@ -1,0 +1,15 @@
+domain,task_type,model_name,primary_metric_name,primary_metric_value,secondary_metric_name,secondary_metric_value,is_best,training_time_sec
+Prediksi Produksi,Regresi,Linear Regression,RMSE (Ton),895.7151,R2 Score,-0.0033,True,0.061
+Prediksi Produksi,Regresi,XGBoost Regressor,RMSE (Ton),896.3773,R2 Score,-0.0048,False,4.796
+Prediksi Produksi,Regresi,Gradient Boosting Regressor,RMSE (Ton),897.4267,R2 Score,-0.0072,False,6.035
+Prediksi Produksi,Regresi,Random Forest Regressor,RMSE (Ton),897.6347,R2 Score,-0.0076,False,3.013
+Prediksi Produksi,Regresi,Decision Tree Regressor,RMSE (Ton),908.6581,R2 Score,-0.0325,False,0.13
+Klasifikasi Keparahan K3,Klasifikasi,XGBoost Classifier,F1-Score (Weighted),0.5151,Accuracy,0.6517,True,1.09
+Klasifikasi Keparahan K3,Klasifikasi,Gradient Boosting Classifier,F1-Score (Weighted),0.5132,Accuracy,0.6508,False,1.644
+Klasifikasi Keparahan K3,Klasifikasi,Random Forest Classifier,F1-Score (Weighted),0.4151,Accuracy,0.3792,False,0.501
+Klasifikasi Keparahan K3,Klasifikasi,Decision Tree Classifier,F1-Score (Weighted),0.2668,Accuracy,0.2125,False,0.012
+Klasifikasi Keparahan K3,Klasifikasi,Logistic Regression,F1-Score (Weighted),0.2569,Accuracy,0.2017,False,1.511
+Klasifikasi Risiko Bahaya,Klasifikasi,Random Forest Hazard,F1-Score (Weighted),0.2702,Accuracy,0.27,True,0.524
+Klasifikasi Risiko Bahaya,Klasifikasi,XGBoost Hazard,F1-Score (Weighted),0.2332,Accuracy,0.2517,False,1.309
+Klasifikasi Risiko Bahaya,Klasifikasi,Gradient Boosting Hazard,F1-Score (Weighted),0.2304,Accuracy,0.2583,False,1.38
+Klasifikasi Risiko Bahaya,Klasifikasi,Decision Tree Hazard,F1-Score (Weighted),0.2302,Accuracy,0.23,False,0.011

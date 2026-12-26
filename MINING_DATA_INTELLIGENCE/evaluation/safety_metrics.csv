@@ -1,0 +1,6 @@
+model_name,model_file,accuracy,precision,recall,f1_score,roc_auc,class_labels_json,confusion_matrix_json,train_samples,test_samples,training_time_sec,is_best
+XGBoost Classifier,xgboost_classifier.pkl,0.6517,0.6789,0.6517,0.5151,0.4981,"[""Berat"", ""Fatal"", ""Ringan"", ""Sedang""]","[[0, 0, 102, 0], [0, 0, 11, 0], [0, 0, 781, 0], [0, 0, 305, 1]]",4800,1200,1.09,True
+Gradient Boosting Classifier,gradient_boosting_classifier.pkl,0.6508,0.4236,0.6508,0.5132,0.4905,"[""Berat"", ""Fatal"", ""Ringan"", ""Sedang""]","[[0, 0, 102, 0], [0, 0, 11, 0], [0, 0, 781, 0], [0, 0, 306, 0]]",4800,1200,1.644,False
+Random Forest Classifier,random_forest_classifier.pkl,0.3792,0.4691,0.3792,0.4151,0.4758,"[""Berat"", ""Fatal"", ""Ringan"", ""Sedang""]","[[12, 4, 51, 35], [0, 0, 6, 5], [130, 24, 370, 257], [61, 17, 155, 73]]",4800,1200,0.501,False
+Decision Tree Classifier,decision_tree_classifier.pkl,0.2125,0.4868,0.2125,0.2668,0.4973,"[""Berat"", ""Fatal"", ""Ringan"", ""Sedang""]","[[26, 23, 22, 31], [3, 2, 1, 5], [276, 138, 159, 208], [117, 60, 61, 68]]",4800,1200,0.012,False
+Logistic Regression,logistic_regression.pkl,0.2017,0.5011,0.2017,0.2569,0.5026,"[""Berat"", ""Fatal"", ""Ringan"", ""Sedang""]","[[31, 33, 16, 22], [2, 3, 3, 3], [194, 271, 140, 176], [71, 113, 54, 68]]",4800,1200,1.511,False
