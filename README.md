@@ -1,17 +1,6 @@
 
-LIST OF FINALE EXAM PROJECT - MACHINE LEARNING 2026
-
-100%
-F46
-
-Prediksi Produksi dan Analisis Keselamatan Kerja Pertambangan Menggunakan Machine Learning
+## Prediksi Produksi dan Analisis Keselamatan Kerja Pertambangan Menggunakan Machine Learning
  
- 
- 	
-Prediksi Produksi dan Analisis Keselamatan Kerja Pertambangan Menggunakan Machine Learning
-Turn on screen reader support
-
-To enable screen reader support, press Ctrl+Alt+Z To learn about keyboard shortcuts, press Ctrl+slashBanner hidden
 
 ## Table of Contents
 
